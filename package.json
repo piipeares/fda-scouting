@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run convert-data && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "convert-data": "python scripts/convert-data.py"
