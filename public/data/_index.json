@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-06-19T17:27:28.073872",
+  "files": [
+    {
+      "file": "Streamlit_Argentina_2025_summary.parquet",
+      "rows": 2886,
+      "columns": 136,
+      "output": "public\\data\\Streamlit_Argentina_2025_summary.json",
+      "size_kb": 9343.5
+    },
+    {
+      "file": "Streamlit_serieA_summary.parquet",
+      "rows": 2162,
+      "columns": 128,
+      "output": "public\\data\\Streamlit_serieA_summary.json",
+      "size_kb": 6512.5
+    },
+    {
+      "file": "players_summary.parquet",
+      "rows": 4517,
+      "columns": 129,
+      "output": "public\\data\\players_summary.json",
+      "size_kb": 13086.1
+    },
+    {
+      "file": "gk_players_summary.parquet",
+      "rows": 323,
+      "columns": 207,
+      "output": "public\\data\\gk_players_summary.json",
+      "size_kb": 1485.6
+    }
+  ]
+}
